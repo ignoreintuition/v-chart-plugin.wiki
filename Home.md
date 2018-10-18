@@ -1,1 +1,1 @@
-Welcome to the v-chart-plugin wiki!
+[API Documentation](https://ignoreintuition.github.io/v-chart-plugin/)
